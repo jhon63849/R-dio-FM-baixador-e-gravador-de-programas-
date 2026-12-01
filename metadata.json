@@ -1,0 +1,6 @@
+{
+  "name": "Rádio Gravador FM",
+  "description": "Aplicativo leve e sem anúncios para ouvir, gravar em MP3 e agendar transmissões ao vivo das rádios 98.1 FM Campo Formoso, Rainha 97.3 FM e estações personalizadas em segundo plano.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

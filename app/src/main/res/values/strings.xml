@@ -1,0 +1,75 @@
+<resources>
+    <string name="app_name">Rádio Gravador FM</string>
+
+    <!-- Navigation Tabs -->
+    <string name="tab_radios">Rádios</string>
+    <string name="tab_scheduler">Agendar</string>
+    <string name="tab_recordings">Gravados</string>
+
+    <!-- Studio / Live Radio Screen -->
+    <string name="studio_badge">ESTÚDIO AO VIVO</string>
+    <string name="studio_subtitle">Ouça e grave em MP3 em segundo plano</string>
+    <string name="add_custom_radio">+ Adicionar Outra Rádio</string>
+    <string name="listen_and_record">Ouvir e Gravar</string>
+    <string name="listen_only">Apenas Ouvir</string>
+    <string name="stop_recording">Parar Gravação</string>
+    <string name="stop_listening">Parar Áudio</string>
+    <string name="mute_while_recording">Mutar som local enquanto grava</string>
+    <string name="unmute_local_sound">Reativar som local</string>
+    <string name="extracting_stream">Detectando stream de áudio...</string>
+    <string name="recording_live_badge">GRAVANDO AO VIVO</string>
+    <string name="listening_live_badge">NO AR</string>
+    <string name="scheduled_remaining_label">Restante agendado</string>
+    <string name="saved_folder_hint">Salvo em Music/GravacoesRadios</string>
+
+    <!-- Add Station Dialog -->
+    <string name="dialog_add_station_title">Adicionar Nova Rádio</string>
+    <string name="field_station_name">Nome da Rádio</string>
+    <string name="field_station_subtitle">Cidade ou Frequência (opcional)</string>
+    <string name="field_station_url">URL do stream ou site da rádio</string>
+    <string name="field_station_url_hint">Ex: https://site.com.br ou link .mp3/.aac/.m3u8</string>
+    <string name="action_save">Salvar</string>
+    <string name="action_cancel">Cancelar</string>
+    <string name="action_delete">Excluir</string>
+    <string name="action_share">Compartilhar</string>
+
+    <!-- Scheduler Screen -->
+    <string name="scheduler_title">Agendar Gravação</string>
+    <string name="scheduler_subtitle">Grave programas automaticamente mesmo com a tela desligada</string>
+    <string name="scheduler_new_button">Novo Agendamento</string>
+    <string name="scheduler_empty_title">Nenhum programa agendado</string>
+    <string name="scheduler_empty_desc">Agende uma rádio, horário de início e duração em minutos para gravar automaticamente em MP3.</string>
+    <string name="scheduler_pick_station">Escolha a Rádio</string>
+    <string name="scheduler_pick_time">Horário de Início</string>
+    <string name="scheduler_pick_duration">Duração (minutos)</string>
+    <string name="scheduler_program_label">Nome do programa (opcional)</string>
+    <string name="scheduler_save_button">Confirmar Agendamento</string>
+
+    <!-- Recordings Screen -->
+    <string name="recordings_title">Programas Gravados</string>
+    <string name="recordings_subtitle">Arquivos MP3 em Music/GravacoesRadios</string>
+    <string name="recordings_empty_title">Nenhuma gravação encontrada</string>
+    <string name="recordings_empty_desc">Toque em Ouvir e Gravar em uma estação para salvar seu primeiro programa em MP3.</string>
+    <string name="recordings_delete_confirm_title">Excluir gravação?</string>
+    <string name="recordings_delete_confirm_msg">O arquivo MP3 será removido permanentemente do dispositivo.</string>
+    <string name="recordings_refresh">Atualizar lista</string>
+
+    <!-- Foreground Service & Notifications -->
+    <string name="notification_channel_name">Gravação de Rádio ao Vivo</string>
+    <string name="notification_channel_desc">Mantém a gravação e reprodução de rádio estáveis com a tela desligada</string>
+    <string name="notification_recording_title">Gravando Rádio ao Vivo...</string>
+    <string name="notification_listening_title">Ouvindo Rádio ao Vivo</string>
+    <string name="notification_action_stop">Parar</string>
+    <string name="notification_action_mute">Mutar</string>
+    <string name="notification_action_unmute">Som</string>
+
+    <!-- Content Descriptions -->
+    <string name="cd_studio_banner">Ilustração de console de estúdio de rádio FM</string>
+    <string name="cd_play_pause">Reproduzir ou pausar gravação</string>
+    <string name="cd_rewind_15">Retroceder 15 segundos</string>
+    <string name="cd_forward_15">Avançar 15 segundos</string>
+    <string name="cd_share_recording">Compartilhar arquivo MP3</string>
+    <string name="cd_delete_recording">Excluir arquivo MP3</string>
+    <string name="cd_delete_station">Remover estação personalizada</string>
+    <string name="cd_cancel_schedule">Cancelar agendamento</string>
+</resources>
